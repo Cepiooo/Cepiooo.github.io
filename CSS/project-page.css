@@ -1,0 +1,480 @@
+.bodypage{
+    background-color:#FDF6E6 ;
+    color:#1A2946; 
+    margin: 0;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    font-family: "Poppins", sans-serif;
+}
+
+h1{
+    font-size: 40px;
+    letter-spacing: 20px;
+    word-spacing: 5px;
+    font-weight: 900;
+}
+
+
+h2{
+    font-size: 30px;
+    letter-spacing: 7px;
+    word-spacing: 5px;
+    font-weight: bolder;
+}
+
+h6{
+    letter-spacing: 5px;
+    word-spacing: 5px;
+    font-size:medium;
+    font-weight: 900;
+    margin: 0;
+}
+
+p{
+    
+    margin: 0;
+    text-indent: 30px;
+    letter-spacing: 5px;
+    word-spacing: 5px;
+    font-weight: 100;
+}
+
+.headertop{
+    background-color: #FDF6E6;
+    box-shadow:0px -5px 10px 0px #1A2946;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    margin: 10px;
+    position: fixed;
+    flex-direction: row;
+    height: 50px;
+    width: 100%;
+    top: -10px;
+    z-index: 100;
+}
+
+.headerleft{
+    background-color: #1A2946;
+    width: 50px;
+    height: 250px;
+    border-radius: 0px 20px 20px 0px;
+    align-items: center;
+    flex-direction: column;
+    display: flex;
+    justify-content:space-evenly;
+    position: fixed;
+    top: 30%;
+    left: 0px;
+    bottom: 70%;
+}
+.AFZIL{
+    margin:0px; 
+    margin-left: 25px;
+}
+
+.iconsetting{
+    height: 20px;
+    margin-right: 25px;
+    opacity: 0;
+}
+
+.img-back{
+    width: 35px;
+}
+
+.img-back:hover{
+    width: 40px;
+    transition: 200ms;
+}
+.img-back:active{
+    opacity: 0.5;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.line-1{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+    height: auto;
+    position: relative;
+    top: -50px;
+}
+.left-1{
+    position: relative;
+    left: 50px;
+}
+
+.p-line1{
+    width: 700px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.BG-line1-1{
+    width: 150px;
+    height: 70px;
+    background-color: #1A2946;
+    border-radius: 5px;
+    position: relative;
+    z-index: -1;
+    bottom: -50px;
+    left: -30px;
+}
+
+.garisjudul-1{
+    background-color: #1A2946;
+    height: 2px;
+    width: 180px;
+    position: relative;
+    left: 80px;
+    top: -10px;
+    margin: 0;
+}
+.button-see-more{
+    background-color: #1A2946;
+    border-radius: 50px;
+    width: 55px;
+    height: 55px;
+}
+.button-see-more:hover{
+    width: 60px;
+    height: 60px;
+    transform: rotate(-90deg);
+    transition: 200ms;
+}
+.button-see-more:active{
+    width: 60px;
+    height: 60px;
+    transform: rotate(-50deg);
+    transition: 200ms;
+}
+
+.right-1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.right-4{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    top:50px;
+}
+.img-line-1{
+    width: 300px;
+    filter: grayscale(80%);
+    position: relative;
+    z-index: 4;
+}
+.img-line-1-1{
+    width: 300px;
+    filter: grayscale(80%);
+    position: relative;
+    z-index: 3;
+}
+.img-line-1-2{
+    width: 300px;
+    filter: grayscale(80%);
+    position: relative;
+    z-index: 2;
+}
+.img-line-1-3{
+    width: 300px;
+    filter: grayscale(80%);
+    position: relative;
+    z-index: 1;
+}
+.img-line-1:hover{
+    width: 320px;
+    filter: grayscale(0%);
+    transition: 200ms;
+    z-index: 4;
+}
+.img-line-1-1:hover{
+    width: 320px;
+    filter: grayscale(0%);
+    transition: 200ms;
+    z-index: 4;
+}
+.img-line-1-2:hover{
+    width: 320px;
+    filter: grayscale(0%);
+    transition: 200ms;
+    z-index: 4;
+}
+.img-line-1-3:hover{
+    width: 320px;
+    filter: grayscale(0%);
+    transition: 200ms;
+    z-index: 4;
+}
+
+
+
+
+.img-line-2{
+    width: 300px;
+    position: relative;
+    z-index: 2;
+    filter: grayscale(80%);
+}
+.img-line-2-1{
+    width: 300px;
+    position: relative;
+    z-index: 3;
+    filter: grayscale(80%);
+}
+.img-line-2-2{
+    width: 300px;
+    position: relative;
+    z-index: 4;
+    filter: grayscale(80%);
+}
+.img-line-2:hover{
+    width: 320px;
+    position: relative;
+    z-index: 2;
+    filter: grayscale(0%);
+    transition: 200ms;
+    z-index: 5;
+}
+.img-line-2-1:hover{
+    width: 320px;
+    position: relative;
+    z-index: 2;
+    filter: grayscale(0%);
+    transition: 200ms;
+    z-index: 5;
+}
+.img-line-2-2:hover{
+    width: 320px;
+    position: relative;
+    z-index: 2;
+    filter: grayscale(0%);
+    transition: 200ms;
+    z-index: 5;
+}
+
+.img-line-2{
+    width: 300px;
+    position: relative;
+    z-index: 2;
+    filter: grayscale(80%);
+}
+.img-line-2-1{
+    width: 300px;
+    position: relative;
+    z-index: 3;
+    filter: grayscale(80%);
+}
+.img-line-2-2{
+    width: 300px;
+    position: relative;
+    z-index: 4;
+    filter: grayscale(80%);
+}
+.img-line-2:hover{
+    width: 320px;
+    position: relative;
+    z-index: 2;
+    filter: grayscale(0%);
+    transition: 200ms;
+    z-index: 5;
+}
+.img-line-2-1:hover{
+    width: 320px;
+    position: relative;
+    z-index: 2;
+    filter: grayscale(0%);
+    transition: 200ms;
+    z-index: 5;
+}
+.img-line-2-2:hover{
+    width: 320px;
+    position: relative;
+    z-index: 2;
+    filter: grayscale(0%);
+    transition: 200ms;
+    z-index: 5;
+}
+
+
+.img-line-3{
+    width: 350px;
+    position: relative;
+    filter: grayscale(80%);
+    z-index: 2;
+}
+.img-line-3-1{
+    width: 350px;
+    position: relative;
+    filter: grayscale(80%);
+    z-index: 3;
+}
+.img-line-3-2{
+    width: 350px;
+    position: relative;
+    filter: grayscale(80%);
+    z-index: 4;
+}
+.img-line-3:hover{
+    width: 370px;
+    position: relative;
+    filter: grayscale(0%);
+    transition: 200ms;
+    z-index: 5;
+}
+.img-line-3-1:hover{
+    width: 370px;
+    position: relative;
+    filter: grayscale(0%);
+    transition: 200ms;
+    z-index: 5;
+}
+.img-line-3-2:hover{
+    width: 370px;
+    position: relative;
+    filter: grayscale(0%);
+    transition: 200ms;
+    z-index: 5;
+}
+
+
+
+
+.line-6{
+    margin-top: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:center;
+    width: 100%;
+}
+.BG-line6-1{
+    width: 150px;
+    height: 60px;
+    background-color: #1A2946;
+    border-radius: 5px;
+    position: relative;
+    z-index: -1;
+    bottom: -63px;
+    left: 145px;
+}
+.button-get-in-touch{
+    background-color: #1A2946;
+    border-radius: 50px;
+    width: 60px;
+    height: 60px;
+}
+.button-get-in-touch:hover{
+    width: 70px;
+    height: 70px;
+    transform: rotate(90deg);
+    transition: 200ms;
+}
+.button-get-in-touch:active{
+    transform: rotate(60deg);
+    transition: 200ms;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.line-2{
+    margin-top: 50px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+}
+.BG-line2-1{
+    width: 250px;
+    height: 70px;
+    background-color: #1A2946;
+    border-radius: 5px;
+    position: relative;
+    z-index: -1;
+    bottom: -50px;
+    left: 100px;
+}
+.BG-line2-1-L{
+    width: 250px;
+    height: 70px;
+    background-color: #1A2946;
+    border-radius: 5px;
+    position: relative;
+    z-index: -1;
+    bottom: -50px;
+    left: 60px;
+}
+.garisjudul-2{
+    background-color: #1A2946;
+    height: 2px;
+    width: 180px;
+    position: relative;
+    left: -20px;
+    top: -10px;
+    margin: 0;
+}
+.img-line-4{
+    width: 150px;
+    filter: grayscale(80%);
+}
+.img-line-4:hover{
+    width: 160px;
+    filter: grayscale(0);
+    transition: 200ms;
+}
+
+
+
+
+
+.BG-line3-1{
+    width: 160px;
+    height: 70px;
+    background-color: #1A2946;
+    border-radius: 5px;
+    position: relative;
+    z-index: -1;
+    bottom: -50px;
+    left: -30px;
+}
+.garisjudul-3{
+    background-color: #1A2946;
+    height: 2px;
+    width: 180px;
+    position: relative;
+    left: -20px;
+    top: -10px;
+    margin: 0;
+}

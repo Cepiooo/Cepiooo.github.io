@@ -1,0 +1,500 @@
+
+.bodyhomepage{
+    background-color:#FDF6E6 ;
+    color:#1A2946; 
+    margin: 0;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    font-family: "Poppins", sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+.E{
+    font-family: "Beau Rivage", cursive;
+}
+
+
+h1{
+    font-size: 40px;
+    letter-spacing: 20px;
+    word-spacing: 5px;
+    font-weight: 900;
+}
+
+
+h2{
+    font-size: 30px;
+    letter-spacing: 7px;
+    word-spacing: 5px;
+    font-weight: bolder;
+}
+
+h6{
+    letter-spacing: 5px;
+    word-spacing: 5px;
+    font-size:x-small;
+    font-weight: 100;
+}
+
+p{
+    text-align:justify;
+    margin: 0;
+    margin-bottom: 30px;  
+    width: 800px;
+    text-indent: 30px;
+    letter-spacing: 5px;
+    word-spacing: 5px;
+    font-weight: 100;
+}
+
+
+.headertop{
+    background-color: #FDF6E6;
+    box-shadow:0px -5px 10px 0px #1A2946;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    margin: 10px;
+    position: fixed;
+    flex-direction: row;
+    height: 50px;
+    width: 100%;
+    top: -10px;
+    z-index: 100;
+}
+
+.AFZIL{
+    margin:0px; 
+    margin-left: 25px;
+    letter-spacing: 3px;
+}
+
+.iconsetting{
+    height: 20px;
+    margin-right: 25px;
+}
+
+.headerleft{
+    background-color: #1A2946;
+    width: 50px;
+    height: 250px;
+    border-radius: 0px 20px 20px 0px;
+    align-items: center;
+    flex-direction: column;
+    display: flex;
+    justify-content:space-evenly;
+    position: fixed;
+    top: 30%;
+    left: 0px;
+    bottom: 70%;
+}
+
+.iconhome{
+    height: 20px;
+}
+.iconhome:hover{
+    height: 25px;
+    transition: 200ms;
+}
+.iconhome:active{
+    height: 28px;
+    transition: 200ms;
+}
+
+.iconprofile{
+    height: 20px;
+}
+.iconprofile:hover{
+    height: 25px;
+    transition: 200ms;
+}
+.iconprofile:active{
+    height: 28px;
+    transition: 200ms;
+}
+
+.iconproject{
+    height: 20px;
+}
+.iconproject:hover{
+    height: 25px;
+    transition: 200ms;
+}
+.iconproject:active{
+    height: 28px;
+    transition: 200ms;
+}
+
+.iconcontact{
+    height: 20px;
+}
+.iconcontact:hover{
+    height: 25px;
+    transition: 200ms;
+}
+.iconcontact:active{
+    height: 28px;
+    transition: 200ms;
+}
+
+
+.halaman{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 100%;
+    height: auto;
+}
+
+.hal1{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 150px;
+    width: 100%;
+    height: auto;
+}
+
+.hal1kiri{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-evenly;
+}
+
+.buttonCV{
+    background-color: #1A2946;
+    color: #FDF6E6;
+    border-radius: 5px;
+    width: 60px;
+    height: 30px;
+    font-size:small;
+    font-weight: 900;
+    letter-spacing: 3px;
+    font-family: "Poppins", sans-serif;
+    cursor: pointer;
+}
+
+.buttonCV:hover {
+    background-color: #FDF6E6;
+    color: #1A2946;
+    border-color: #1A2946;
+    transition: 200ms;
+}
+.buttonCV:active{
+    opacity: 0.5;
+}
+
+.hal1kanan{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-evenly;
+}
+
+.hal2{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content:space-evenly;
+    width: 100%;
+    height: auto;
+    margin-top: 300px;
+}
+
+.hal2kiri{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    height: auto;
+}
+
+.bghal2{
+    position: relative;
+    width: 150px;
+    height: 60px;
+    border-radius: 5px;
+    background-color: #1A2946;
+    left: -20px;
+    top: 45px;
+    z-index: -1;
+}
+
+.butonhal2{
+    background-color: #1A2946;
+    color: #FDF6E6;
+    border-radius: 5px;
+    width: 100px;
+    height: 30px;
+    font-size:small;
+    font-weight: 700;
+    margin-top: 40px;
+    margin-left: 100px;
+}
+
+.garisjudul2{
+    background-color: #1A2946;
+    height: 2px;
+    width: 150px;
+    position: relative;
+    left: 40px;
+    margin-bottom: 20px;
+}
+
+.hal2tengah{
+    background-color: #1A2946;
+    border-radius: 10px;
+    height: 200px;
+    width: 3px;
+}
+
+.hal2kanan{
+    display: flex;
+    align-items: center;
+    align-content: center;
+    width: 400px;
+}
+
+.img1prfl{
+    width: 370px;
+    margin-bottom: 20px;
+    filter:grayscale(80%)
+}
+.img1prfl:hover{
+    width: 390px;
+    transition: 300ms;
+    filter:grayscale(0%)
+}
+
+.img2prfl{
+    position: relative;
+    width: 280px;
+    right: 200px;
+    top: 70px;
+    filter:grayscale(80%)
+}
+.img2prfl:hover{
+    width: 300px;
+    transition: 300ms;
+    filter:grayscale(0%)
+}
+
+
+
+.hal3{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content:space-evenly;
+    width: 100%;
+    height: auto;
+    margin-top: 300px;
+}
+
+
+.hal3kiri{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    height: auto;
+}
+
+
+.garisjudul3{
+    background-color: #1A2946;
+    height: 2px;
+    width: 100px;
+    position: relative;
+    left: 10px;
+    margin-bottom: 20px;
+}
+
+.bghal3{
+    position: relative;
+    width: 190px;
+    height: 60px;
+    border-radius: 5px;
+    background-color: #1A2946;
+    right: -70px;
+    bottom: -50px;
+    z-index: -1;
+}
+
+.butonhal3{
+    background-color: #1A2946;
+    color: #FDF6E6;
+    border-radius: 5px;
+    width: 120px;
+    height: 30px;
+    font-size:small;
+    font-weight: 700;
+    margin-top: 40px;
+    margin-left: 100px;
+}
+
+
+.hal3kanan{
+    display: flex;
+    align-items: center;
+    align-content: center;
+    width: 400px;
+}
+
+.img1prjct{
+    position: relative;
+    width: 350px;
+    top: -100px;
+    left: -50px;
+    filter:grayscale(80%)
+}
+
+.img2prjct{
+    position: relative;
+    width: 350px;
+    left: -250px;
+    filter:grayscale(80%)
+}
+
+.img3prjct{
+    position: relative;
+    width: 350px;
+    bottom: -100px;
+    left: -700px;
+    filter:grayscale(80%)
+}
+
+.img1prjct:hover{
+    width: 370px;
+    transition: 300ms;
+    filter:grayscale(0%)
+}
+.img2prjct:hover{
+    width: 370px;
+    transition: 300ms;
+    filter:grayscale(0%)
+}
+.img3prjct:hover{
+    width: 370px;
+    transition: 300ms;
+    filter:grayscale(0%)
+}
+
+
+
+
+
+.hal4{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content:space-evenly;
+    width: 100%;
+    height: auto;
+    margin-top: 300px;
+}
+
+
+
+.hal4kiri{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    height: auto;
+}
+
+
+.garisjudul4{
+    background-color: #1A2946;
+    height: 2px;
+    width:160px;
+    position: relative;
+    left: 70px;
+    margin-bottom: 20px;
+}
+
+.bghal4{
+    position: relative;
+    width: 170px;
+    height: 60px;
+    border-radius: 5px;
+    background-color: #1A2946;
+    left: -30px;
+    top: 50px;
+    z-index: -1;
+}
+
+.iconhal4{
+    margin-top: 40px;
+    margin-left: 100px;
+    position: relative;
+    width: 270px;
+}
+
+
+
+.button4{
+    height: 40px;
+    width: 40px;
+    border-radius: 50px;
+    background-color: #1A2946;
+    border-style: none;
+    cursor: pointer;
+}
+.button4:hover{
+    height: 45px;
+    width: 45px;
+    transition: 200ms;
+}
+.button4:active{
+    opacity: 0.5;
+}
+
+.iconscontact{
+    color: #FDF6E6;
+    font-size: 20px;
+}
+
+.hal4kanan{
+    display: flex;
+    align-items: center;
+    align-content: center;
+    width: 400px;
+}
+
+.img1contc{
+    position: relative;
+    height: 400px;
+    top: 0px;
+    left: -10px;
+    filter:grayscale(80%)
+}
+.img2contc{
+    position: relative;
+    width: 250px;
+    left: -150px;
+    top: 120px;
+    filter:grayscale(80%)
+}
+.img1contc:hover{
+    filter:grayscale(0%);
+    transition: 300ms;
+    height: 420px;
+}
+.img2contc:hover{
+    width: 270px;
+    filter:grayscale(0%);
+    transition: 300ms;
+}
+
+.Bottom{
+    margin-top: 200px;
+    margin-bottom: 20px;
+}
